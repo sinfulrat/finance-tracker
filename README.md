@@ -15,7 +15,6 @@ A full stack personal finance tracker built with React, Node.js, and Express.
 ## How to Run Locally
 
 ### 1. Clone the repository
-git clone https://github.com/YOURUSERNAME/finance-tracker.git
 cd finance-tracker
 
 ### 2. Run the backend
